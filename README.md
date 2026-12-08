@@ -33,14 +33,17 @@
 
 ## Инструкция по сборке
 *Клонируйте репозиторий:
-   ```cmd
-   git clone https://github.com/EkaterinaOlegovnaKrasnova/data_parser_for_t2.git
-   cd data_parser_for_t2
-   (Или скачайте ZIP-архив: нажмите зелёную кнопку Code → Download ZIP на GitHub и распакуйте его).```
+1. Клонируйте репозиторий:
+```cmd
+git clone https://github.com/EkaterinaOlegovnaKrasnova/data_parser_for_t2.git
+cd data_parser_for_t2
+```
+   (Или скачайте ZIP-архив: нажмите зелёную кнопку Code → Download ZIP на GitHub и распакуйте его).
 
-*Откройте файл data_parser.pro в Qt Creator.
-*Настройте комплект (Kit): выберите установленную версию Qt и компилятор.
-*Нажмите «Собрать» (Build) и «Запустить» (Run).
+
+2. Откройте файл data_parser.pro в Qt Creator.
+3. Настройте комплект (Kit): выберите установленную версию Qt и компилятор.
+4. Нажмите «Собрать» (Build) и «Запустить» (Run).
 
 #Как пользоваться
 *По умолчанию в коде включен демо-режим (DEMO_MODE = true в mainwindow.h). В этом режиме вам не нужны реальные файлы баз данных:
